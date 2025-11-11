@@ -1,0 +1,21 @@
+# NetBeans build folders
+/build/
+/dist/
+
+# NetBeans private project settings
+/nbproject/private/
+
+# Compiled class files
+*.class
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Maven/Gradle folders (if used)
+target/
+.gradle/
